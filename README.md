@@ -23,7 +23,7 @@ installée sur l'appareil. Elle fonctionne sous _Linux_, _Windows_ et _macOS_.
 
 [![Linux](https://img.shields.io/badge/Linux-download-orange?style=for-the-badge&logo=linux)](doc/linux0.md) [![Windows](https://img.shields.io/badge/Windows-download-blue?style=for-the-badge&logo=windows)](doc/windows0.md) [![macOS](https://img.shields.io/badge/macOS-download-brightgreen?style=for-the-badge&logo=apple)](doc/macos0.md)
 
-![screenshot](2.png)
+![screenshot](4.png)
 
 ## Ce logiciel se concentre sur :
 
