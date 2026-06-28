@@ -15,7 +15,6 @@ leur nom contient `iCastJ45`.**
 
 <img src="logo_j45fr.png" width="128" height="128" alt="scrcpy" align="right" />
 
-_prononcé "**scr**een **c**o**py**"_
 
 Cette application permet de dupliquer l'écran (vidéo et audio) des appareils Android connectés via USB ou
 [TCP/IP](doc/connection.md#tcpip-wireless) et de les contrôler à l'aide du
@@ -24,7 +23,7 @@ installée sur l'appareil. Elle fonctionne sous _Linux_, _Windows_ et _macOS_.
 
 [![Linux](https://img.shields.io/badge/Linux-download-orange?style=for-the-badge&logo=linux)](doc/linux0.md) [![Windows](https://img.shields.io/badge/Windows-download-blue?style=for-the-badge&logo=windows)](doc/windows0.md) [![macOS](https://img.shields.io/badge/macOS-download-brightgreen?style=for-the-badge&logo=apple)](doc/macos0.md)
 
-![screenshot](screenshot-debian-600.png)
+![screenshot](2.png)
 
 ## Ce logiciel se concentre sur :
 
