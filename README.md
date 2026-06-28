@@ -4,7 +4,7 @@ Dépôt de distribution pour l'application iCastJ45 (Android Mirroring Control H
 
 - Télécharger l'application : [iCastJ45 4.5.2.rar](./iCastJ45%204.5.2.rar) (téléchargez l'archive pour l'utiliser).
 
-**Ce dépôt GitHub (<https://github.com/James45FR/iCastJ45>) est la seule source officielle
+**Ce dépôt GitHub (<https://github.com/James45FR/iCastJ45-Release>)**
 
 du projet. Ne téléchargez pas de versions provenant de sites web non officiels, même si
 leur nom contient `iCastJ45`.**
