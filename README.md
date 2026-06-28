@@ -59,29 +59,29 @@ installée sur l'appareil. Elle fonctionne sous _Linux_, _Windows_ et _macOS_.
 
 - Interface
 
-![screenshot](assets/0.png)
+![screenshot](0.png)
 
 Ses fonctionnalités incluent :
 
-- [transmission audio](doc/audio.md) (Android 11 et versions ultérieures)
+- [transmission audio] (Android 11 et versions ultérieures)
 
-- [enregistrement](doc/recording.md)
+- [enregistrement]
 
-- [Affichage virtuel](doc/virtual-display.md)
+- [Affichage virtuel]
 
-- Mise en miroir avec [écran éteint sur appareil Android](doc/device.md#turn-screen-off)
+- Mise en miroir avec [écran éteint sur appareil Android]
 
-- [Copier-coller](doc/control.md#copy-paste) bidirectionnel
+- [Copier-coller] bidirectionnel
 
-- [Qualité configurable](doc/video.md)
+- [Qualité configurable]
 
-- [Mise en miroir de la caméra](doc/camera.md) (Android 12+)
+- [Mise en miroir de la caméra] (Android 12+)
 
-- [Mise en miroir comme webcam (V4L2)](doc/v4l2.md) (Linux uniquement)
+- [Mise en miroir comme webcam (V4L2)] (Linux uniquement)
 
-- Simulation physique du [clavier](hid-keyboard) et de la [souris](hid-mouse) (HID)
+- Simulation physique du [clavier] et de la [souris]
 
-- Prise en charge des [manettes de jeu](doc/gamepad.md)
+- Prise en charge des [manettes de jeu]
 
 - Mode OTG](doc/otg.md)
 
@@ -91,7 +91,7 @@ Ses fonctionnalités incluent :
 
 L'appareil Android doit disposer au minimum de l'API 21 (Android 5.0).
 
-La [transmission audio](doc/audio.md) est prise en charge à partir de l'API 30 (Android 11 et versions ultérieures).
+La [transmission audio] est prise en charge à partir de l'API 30 (Android 11 et versions ultérieures).
 
 ## ---> Assurez-vous d'avoir [activé le débogage USB](enable-adb) sur votre ou vos appareils. <---
 
