@@ -9,11 +9,11 @@ Dépôt de distribution pour l'application iCastJ45 (Android Mirroring Control H
 du projet. Ne téléchargez pas de versions provenant de sites web non officiels, même si
 leur nom contient `iCastJ45`.**
 
-![screenshot](assets/logo_j45fr.png)
+![screenshot](logo_j45fr.png)
 
 # iCastJ45 (v4.5.2)
 
-<img src="app/data/iCastJ45.svg" width="128" height="128" alt="scrcpy" align="right" />
+<img src="logo_j45fr.png" width="128" height="128" alt="scrcpy" align="right" />
 
 _prononcé "**scr**een **c**o**py**"_
 
@@ -24,7 +24,7 @@ installée sur l'appareil. Elle fonctionne sous _Linux_, _Windows_ et _macOS_.
 
 [![Linux](https://img.shields.io/badge/Linux-download-orange?style=for-the-badge&logo=linux)](doc/linux0.md) [![Windows](https://img.shields.io/badge/Windows-download-blue?style=for-the-badge&logo=windows)](doc/windows0.md) [![macOS](https://img.shields.io/badge/macOS-download-brightgreen?style=for-the-badge&logo=apple)](doc/macos0.md)
 
-![screenshot](assets/screenshot-debian-600.png)
+![screenshot](screenshot-debian-600.png)
 
 ## Ce logiciel se concentre sur :
 
@@ -32,11 +32,11 @@ installée sur l'appareil. Elle fonctionne sous _Linux_, _Windows_ et _macOS_.
 
 - **performances** : 30 à 120 images/s, selon l'appareil
   
-![screenshot](assets/3.png)
+![screenshot](3.png)
 
 - **qualité** : 1920 × 1080 ou supérieure
 
-![screenshot](assets/2.png)
+![screenshot](2.png)
 
 - 4K (Ultra HD) (limite la dimension à 3840px)
 - 2K (Quad HD) (limite la dimension à 2560px)
